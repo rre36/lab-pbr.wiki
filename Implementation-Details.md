@@ -20,7 +20,7 @@
 
 ## For Resourcepack Creators
 ### Required Components:
-* use of the correct channel assignments of the data, as detailed in the texture details
+* use of the correct channel assignments of the data, as detailed in the specular texture details
 
 ### Optional Components:
 * usage of a normalmap
