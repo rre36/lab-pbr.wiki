@@ -13,7 +13,7 @@
 
 
 **If any optional components are supported, they shall be enabled out of the box when enabling resourcepack support.**
-**However expensive Effects like POM are excluded from this.**
+**However, expensive Effects like POM are excluded from this.**
 
 
 ***
