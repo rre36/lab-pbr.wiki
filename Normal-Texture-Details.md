@@ -5,6 +5,7 @@
     * ``normals = normalize(normalTexture.rgb);``
     * ``ao 	= length(normalTexture.rgb);``
   * the encoding is done by multiplying the ao into the normalmap
+  * ao is stored in sqrt() in a range of 17 to 255 to avoid normalmap crushing
 
 * ### Heighmap:
   * the heightmap used for POM or possibly displacement in the future will be stored in the alpha channel of the normalmap
