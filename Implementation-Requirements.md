@@ -1,7 +1,7 @@
 ## For Shaderpack Developers
 ### Required Components:
 * decoding of the RGB channels into the correct material data
-* decoding of the f0/reflectance data into the according metallic data, as detailed above
+* decoding of the f0/reflectance data into the according metallic data, as detailed in the specular texture details
 * normalizing of the normalmap before processing it to avoid compatibility issues
 
 ### Optional Components:
