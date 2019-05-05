@@ -12,7 +12,8 @@
   * this data gets stored linearly
 
 * ### Alpha
-  * sss on foliage, emission on other blocks, must be between 1 and 254, otherwise the shaderpack ignores it
+  * sss/emission, must be between 1 and 254, otherwise the shaderpack ignores it
+  * 1-127 are used for subsurface scattering, 128-254 are used for emission
   * this data gets stored linearly
 
 
