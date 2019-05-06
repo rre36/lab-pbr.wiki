@@ -16,7 +16,7 @@
   * 1-127 are used for subsurface scattering, 128-254 are used for emission
   * this data gets stored linearly
 
-
+**As of now the blue channel and 1-127 of the alpha channel are reserved for future use on metals**.
 
 ## Information about the creation and processing of metals:
 **Materials with an f0>0.9 will be processed as metallic**
