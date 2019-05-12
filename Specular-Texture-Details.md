@@ -2,7 +2,7 @@
 * ### Red
   * smoothness/inverse roughness
   * encoding math: ``1-sqrt(roughness)`` with roughness being ``1.0-smoothness``
-  * decoding math: ``pow2(1-storedSmoothness)``
+  * decoding math: ``roughness = pow2(1-storedSmoothness)``
 
 * ### Green
   * reflectance/f0, essential for decoding the kind of material used
