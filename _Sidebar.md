@@ -4,3 +4,7 @@
   * [Normal Texture](https://github.com/rre36/lab-pbr/wiki/Normal-Texture-Details)
   * [Specular Texture](https://github.com/rre36/lab-pbr/wiki/Specular-Texture-Details)
   * [Requirements ](https://github.com/rre36/lab-pbr/wiki/Implementation-Requirements)
+
+### Supported Packs
+  * [Shader Packs](https://github.com/rre36/lab-pbr/wiki/Shader-Packs)
+  * [Resource Packs](https://github.com/rre36/lab-pbr/wiki/Resource-Packs)
