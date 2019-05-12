@@ -1,7 +1,7 @@
 ## Assignment of the RGBA-Channels of the Specular Texture
 * ### Red
   * smoothness/inverse roughness
-  * encoding math: ``1-sqrt(1-linearSmoothness)``
+  * encoding math: ``1-sqrt(roughness)`` with roughness being ``1.0-smoothness``
   * decoding math: ``pow2(1-storedSmoothness)``
 
 * ### Green
