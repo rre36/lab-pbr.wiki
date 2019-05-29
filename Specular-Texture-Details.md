@@ -24,7 +24,7 @@
 
 Metallic elements no longer use the f0 data for calculating the f0, but the albedo texture instead, allowing for more accurate results and more control over the resulting colored fresnel effect.
 
-## Why this this organisation for the channels ? :
+## Why this organisation for the channels ? :
  - Red is smoothness in most previous format, letting it like that simplfy the transition.
  - same goes for green
 
