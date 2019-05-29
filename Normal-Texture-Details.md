@@ -8,4 +8,4 @@
   * ao is stored in sqrt() in a range of 17 to 255 to avoid normalmap crushing
 
 * ### Heighmap:
-  * the heightmap used for POM or possibly displacement in the future will be stored in the alpha channel of the normalmap
+  * the heightmap used for POM is stored in the alpha channel of the normalmap, a value of 0 (pure black on the heightmap) mean a depth of 25% in the block.
