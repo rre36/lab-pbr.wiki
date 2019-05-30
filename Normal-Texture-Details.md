@@ -9,4 +9,4 @@
 
 * ### Heighmap:
   * the heightmap used for POM is stored in the alpha channel of the normalmap, a value of 0 (pure black on the heightmap) represents a depth of 25% in the block.
-  * however be aware that a value of 0 on the heightmap **will** cause some issues with certain shader's POM-implementation, so a minimum of 1 is recommended instead
+  * however be aware that a value of 0 on the heightmap **will** cause some issues with certain shader's POM-implementations, so a minimum of 1 is recommended instead
