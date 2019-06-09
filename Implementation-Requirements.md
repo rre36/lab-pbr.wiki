@@ -10,6 +10,7 @@
 * processing of emissive data
 * processing of material ao
 * using the heightmap provided for effects like POM
+* usage of hardcoded metal types
 
 
 **If any optional components are supported, they shall be enabled out of the box when enabling resourcepack support.**
