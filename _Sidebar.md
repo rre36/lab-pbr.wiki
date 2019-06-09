@@ -7,3 +7,5 @@
 ### Supported Packs
   * [Shader Packs](https://github.com/rre36/lab-pbr/wiki/Shader-Packs)
   * [Resource Packs](https://github.com/rre36/lab-pbr/wiki/Resource-Packs)
+
+[Version History](https://github.com/rre36/lab-pbr/wiki/Version-History)
