@@ -1,0 +1,5 @@
+* #### labPBR v1.1:
+  * added specification for hardcoded metals
+  * reorganized emission, sss and porosity in order to distribute the precision available based on importance and usage
+* #### labPBR v1.0:
+  * initial specification
