@@ -24,6 +24,8 @@
 
 Certain metal types will be hardcoded into the shaderpack and applied based on the f0 value. These hardcoded metals are assigned to certain values between 230 and 254, so that they can be properly decoded by the shaderpack. However certain shaderpacks may not make use of the hardcoded metals and use the regular albedo based metallic fresnel instead.
 
+A f0 value of 255 will tell the shaderpack to use the old albedo based method instead of hardcoded values.
+
 * insert data sheet for hardcoded metal values *
 
 ## Why this organisation for the channels ? :
