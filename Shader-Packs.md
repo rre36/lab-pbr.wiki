@@ -1,3 +1,5 @@
+### These shaderpacks have approved support for the labPBR standard.
+
 | Name | Link | Porosity | SSS | Emission | Material AO | POM | Hardcoded Metals |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Kappa Shader | [Website](https://rre36.github.io/GLSL-ShaderRepo/) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |
