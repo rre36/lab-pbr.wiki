@@ -9,20 +9,22 @@
   * this data gets stored in sqrt()
 
 * ### Blue
-  * porosity on dielectrics, (eventual use for anisotropy on metals in the future)
-  * this data gets stored linearly
+  * #### on dielectrics:
+    * porosity in 0-64, sss in 65-255
+    * this data gets stored linearly
+  * #### on metals:
+    * reserved for future use
 
 * ### Alpha
-  * sss/emission, must be between 1 and 254, otherwise the shaderpack ignores it
-  * 1-127 are used for subsurface scattering, 128-254 are used for emission
+  * emission, must be between 1 and 254, otherwise the shaderpack ignores it
   * this data gets stored linearly
 
-**As of now the blue channel and 1-127 of the alpha channel are reserved for future use on metals**.
-
 ## Information about the creation and processing of metals:
-**Materials with an f0>0.9 will be processed as metallic**
+**Materials with an f0>230 will be processed as metallic**
 
-Metallic elements no longer use the f0 data for calculating the f0, but the albedo texture instead, allowing for more accurate results and more control over the resulting colored fresnel effect.
+Certain metal types will be hardcoded into the shaderpack and applied based on the f0 value. These hardcoded metals are assigned to certain values between 230 and 254, so that they can be properly decoded by the shaderpack. However certain shaderpacks may not make use of the hardcoded metals and use the regular albedo based metallic fresnel instead.
+
+* insert data sheet for hardcoded metal values *
 
 ## Why this organisation for the channels ? :
  - red is smoothness in most previous formats, letting it like that simplifies the transition.
