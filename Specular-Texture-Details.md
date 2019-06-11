@@ -1,39 +1,46 @@
-## Assignment of the RGBA-Channels of the Specular Texture
+## What each channel represents:
 * ### Red
-  * smoothness/inverse roughness
-  * encoding math: ``smoothnessData = 1-sqrt(roughness)`` with roughness being ``1.0-smoothness``
-  * decoding math: ``roughness = pow2(1-smoothnessData)``
+  * Represents "perceptual" smoothness.
+    * Convert perceptual smoothness to linear roughness with `roughness = pow(1 - perceptualSmoothness, 2)`
+    * Convert linear roughness to perceptual smoothness with `perceptualSmoothness = 1 - sqrt(roughness)`
 
 * ### Green
-  * reflectance/f0, essential for decoding the kind of material used
-  * this data gets stored in sqrt()
+  * Values from 0 to 229 represent F0, also known as reflectance.  
+    This is stored non-linearly to improve the precision where it is needed.  
+    Note that a value of 229 represents exactly 229 divided by 255, or approximately 90%, instead of 100%.
+    * Convert this to linear F0 by squaring it.
+    * Convert linear F0 to this by taking the square-root.
+  * Values from 230 to 255 represent various different metals.  
+    Details about this range is provided below.
 
 * ### Blue
-  * #### on dielectrics:
-    * porosity in 0-64, sss in 65-255
-    * this data gets stored linearly
-  * #### on metals:
-    * reserved for future use
+  * #### On dielectrics:
+    * Values from 0 to 64 represent porosity.
+    * Values from 65 to 255 represent subsurface-scattering.
+    * Both porosity and subsurface-scattering are stored linearly.
+  * #### On metals:
+    * Reserved for future use.
 
 * ### Alpha
-  * emission, must be between 1 and 254, otherwise the shaderpack ignores it
-  * this data gets stored linearly
+  * Values from 0 to 254 represent emission.  
+    This is stored linearly.
+  * A value of 255 represents nothing, to prevent possible issues.
 
-## Information about the creation and processing of metals:
-**Materials with an f0>230 will be processed as metallic**
+## How metals work:
 
-Certain metal types will be hardcoded into the shaderpack and applied based on the f0 value. These hardcoded metals are assigned to certain values between 230 and 254, so that they can be properly decoded by the shaderpack. However certain shaderpacks may not make use of the hardcoded metals and use the regular albedo based metallic fresnel instead.
+In order to allow a more accurate representation of metals with the limited amount of information that can be provided, certain metals have been predefined and are selected by setting the green channel to specific values from 230 to 254.  
+If you want a metal that isn't among the predefined metals, you can also set the green channel to a value of 255. In this case, the albedo will instead be used as the F0. This is less accurate, but often it still gives decent results.
 
-A f0 value of 255 will tell the shaderpack to use the old albedo based method instead of hardcoded values.
+Note that certain shaderpacks may not support these predefined metals, and will treat the entire range from 230 to 255 as though it had a value of 255.
 
-* insert data sheet for hardcoded metal values *
+** insert data sheet for predefined metals here **
 
-## Why this organisation for the channels ? :
- - red is smoothness in most previous formats, letting it like that simplifies the transition.
- - same goes for green
+## Reasoning for this specific organization:
+For the red and green channels, it is fairly simple:
+* Red represents smoothness in most previous formats, and there isn't a good reason to change that.
+* Green represents metalness in most previous formats. Assigning values for patial metals, while not realistic, could often be used to somewhat control F0.
 
-The rest is a little more complicated.
-Note that we don't have space in _n for more data, so SSS, Porosity and Emission have to be placed in the last two channels, blue and alpha. Meaning the two attributes will have to be stored in the same channel. We choose Emission and SSS, since SSS is used on plants, and plants don't glow in Minecraft :p 
+For the rest, we only had two channels left for emission, porosity, and subsurface-scattering, so two of them had to be stored in the same channel.
+We chose to have porosity and subsurface-scattering in the same channel.
 
-As for why it's on the alpha channel, it is because it allows the texture artist to make the emissive map separate from the rest (which is really practical) and just merge it with _s as the alpha channel later, exactly like we do for POM with _n.  
-
+Finally, placing emission in alpha allows the texture artist to make the emissive map separate from the rest and then merge it with _s as the alpha channel later, exactly like we do for parallax with _n.
