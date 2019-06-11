@@ -4,6 +4,8 @@
     * Convert perceptual smoothness to linear roughness with `roughness = pow(1 - perceptualSmoothness, 2)`
     * Convert linear roughness to perceptual smoothness with `perceptualSmoothness = 1 - sqrt(roughness)`
 
+  For texture artist: to represent things, a value of 255 (100%) would be polished granite, it is very smooth meaning it reflects light source, but isn't mirror-like, a value of 0 (0%) would be rust or rough mountain rocks
+
 * ### Green
   * Values from 0 to 229 represent F0, also known as reflectance.  
     This is stored non-linearly to improve the precision where it is needed.  
@@ -12,6 +14,8 @@
     * Convert linear F0 to this by taking the square-root.
   * Values from 230 to 255 represent various different metals.  
     Details about this range is provided below.
+
+  For texture artist: see this as mirror-like reflection (reflecting the world) unlike smoothness where it would be reflection of light sources, a value of 0 would be wool (it doesn't reflect at all) and a value of 254 would be obsidian shard/glass
 
 * ### Blue
   * #### On dielectrics:
