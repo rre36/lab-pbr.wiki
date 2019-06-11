@@ -4,7 +4,7 @@
     * Convert perceptual smoothness to linear roughness with `roughness = pow(1 - perceptualSmoothness, 2)`
     * Convert linear roughness to perceptual smoothness with `perceptualSmoothness = 1 - sqrt(roughness)`
 
-  For texture artist: to represent things, a value of 255 (100%) would be polished granite, it is very smooth meaning it reflects light source, but isn't mirror-like, a value of 0 (0%) would be rust or rough mountain rocks
+  For texture artists: A value of 255 (100%) results in a very smooth material (eg. polished granite). A value of 0 (0%) creates a rough material (eg. rocks).
 
 * ### Green
   * Values from 0 to 229 represent F0, also known as reflectance.  
@@ -15,7 +15,7 @@
   * Values from 230 to 255 represent various different metals.  
     Details about this range is provided below.
 
-  For texture artist: see this as mirror-like reflection (reflecting the world) unlike smoothness where it would be reflection of light sources, a value of 0 would be wool (it doesn't reflect at all) and a value of 229 would be obsidian shard/glass
+  For texture artists: This can be described as the minimal reflection strength of the material. So a low f0 value results in a less intense reflection when looking directly at the material while a higher f0 value causes a stronger and more visible reflection. Unlike traditional specularity however this is not a multiplier for the reflection strength, meaning that reflections at steep angles will always be stronger (called "Fresnel", more information about that here: [Principle of the Fresnel effect](https://www.researchgate.net/figure/Principle-of-the-Fresnel-effect-the-amount-of-reflection-on-a-reflective-surface-depends_fig3_319178578) )
 
 * ### Blue
   * #### On dielectrics:
@@ -26,10 +26,10 @@
     * Reserved for future use.
 
 * ### Alpha
-  * it can have value from 0 to 254, 0 being 0% of emissiveness and 254 being 100%
-  This is stored linearly.
+  * it can have values from 0 to 254, 0 being 0% of emissiveness and 254 being 100%.
+  * This is stored linearly.
 
-  For texture artist: the lower the value the less light it will emit, the higher the more luminescent it'll be, but never use a value of 255.
+  For texture artists: the lower the value the less light it will emit, the higher the more luminescent it'll be, but never use a value of 255 since this will cause it to be ignored.
 
 ## How metals work:
 
