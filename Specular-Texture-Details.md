@@ -15,7 +15,7 @@
   * Values from 230 to 255 represent various different metals.  
     Details about this range is provided below.
 
-  For texture artist: see this as mirror-like reflection (reflecting the world) unlike smoothness where it would be reflection of light sources, a value of 0 would be wool (it doesn't reflect at all) and a value of 254 would be obsidian shard/glass
+  For texture artist: see this as mirror-like reflection (reflecting the world) unlike smoothness where it would be reflection of light sources, a value of 0 would be wool (it doesn't reflect at all) and a value of 229 would be obsidian shard/glass
 
 * ### Blue
   * #### On dielectrics:
