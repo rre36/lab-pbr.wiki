@@ -22,9 +22,10 @@
     * Reserved for future use.
 
 * ### Alpha
-  * Values from 0 to 254 represent emission.  
-    This is stored linearly.
-  * A value of 255 represents nothing, to prevent possible issues.
+  * it can have value from 0 to 254, 0 being 0% of emissiveness and 254 being 100%
+  This is stored linearly.
+
+  For texture artist: the lower the value the less light it will emit, the higher the more luminescent it'll be, but never use a value of 255.
 
 ## How metals work:
 
@@ -43,4 +44,4 @@ For the red and green channels, it is fairly simple:
 For the rest, we only had two channels left for emission, porosity, and subsurface-scattering, so two of them had to be stored in the same channel.
 We chose to have porosity and subsurface-scattering in the same channel.
 
-Finally, placing emission in alpha allows the texture artist to make the emissive map separate from the rest and then merge it with _s as the alpha channel later, exactly like we do for parallax with _n.
+Finally, placing emission in alpha allows the texture artist to easily make the emissive map separate from the rest and then merge it with _s as the alpha channel later, exactly like we do for parallax (POM) with _n.
