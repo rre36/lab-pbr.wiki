@@ -1,3 +1,5 @@
+! Note that thanks to the converter any resource-packs with PBR can support this format with a little conversion, this list is just resource-packs specifically created with lab-pbr format in mind.
+
 | Name | Link | Normals | Heightmap | AO | Porosity | Emission | SSS |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Flows Photo Realism | [Website](https://anthonyagn.github.io/others.html) | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: | :heavy_check_mark: | :x: |
