@@ -1,4 +1,5 @@
-! Note that thanks to the converter any resource-packs with PBR can support this format with a little conversion, this list is just resource-packs specifically created with lab-pbr format in mind.
+! Note that thanks to the converter **any resource-packs with PBR** can support this format with some clicks and almost no work,
+this list is just resource-packs specifically created with lab-pbr format in mind.
 
 | Name | Link | Normals | Heightmap | AO | Porosity | Emission | SSS |
 | --- | --- | --- | --- | --- | --- | --- | --- |
