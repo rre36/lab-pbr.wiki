@@ -1,4 +1,5 @@
 ## What each channel represents:
+
 * ### Red
   * Represents "perceptual" smoothness.
     * Convert perceptual smoothness to linear roughness with `roughness = pow(1 - perceptualSmoothness, 2)`
