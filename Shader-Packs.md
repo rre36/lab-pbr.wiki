@@ -6,5 +6,6 @@
 | Kappa Shader | [Website](https://rre36.github.io/GLSL-ShaderRepo/) | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  |
 | Nostalgia Shader | [Website](https://rre36.github.io/GLSL-LegacyShader/) | ❌  | ❌  | ✔️ | ✔️ | ❌ | ❌ |
 | Spectrum | [Github](https://github.com/zombye/spectrum) | ❌  | ✔️  | ✔️  | ✔️  | ✔️  | ❌  |
+| Vanilla Plus | [Website](https://rre36.github.io/glProjectsWeb/) | ❌  | ❌  | ✔️ | ✔️ | ❌ | ❌ |
 
 **This list may also take public development versions into account, so make sure to also check the distribution channels for dev-versions.**
