@@ -1,3 +1,6 @@
+! Note that you really only need to read correctly the smoothness (red) and f0 (green) datas to be lab-pbr ready, the others are here and standarized if you want to use them but are optionnals. !
+(more info on https://github.com/rre36/lab-pbr/wiki/Implementation-Requirements)
+
 ## What each channel represents:
 
 * ### Red
