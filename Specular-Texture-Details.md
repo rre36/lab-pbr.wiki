@@ -30,6 +30,10 @@
   * #### On metals:
     * Reserved for future use.
 
+  __For texture artists__ : For porosity, see it as how much water the material can absord, some exemple values woud be :
+     sand = 64 (it's the material absorbing the most water), wool = 38, wood = 12, metal (and everything impermeable)= 0. 
+     It, for exemple, allow for much more pleasing landscape when it rain in shader supporting it with puddle.
+
 * ### Alpha
   * it can have values from 0 to 254, 0 being 0% of emissiveness and 254 being 100%.
   * This is stored linearly.
