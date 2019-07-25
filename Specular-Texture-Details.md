@@ -1,4 +1,4 @@
-**Note that your shaderpack only is required to correctly read the smoothness (red) and f0 (green) data to be labPBR ready: The other datasets that are specified are optional components. More detail about that can be found in the [Implementation Requirements](https://github.com/rre36/lab-pbr/wiki/Implementation-Requirements).**
+**Note that your shaderpack is only required to correctly read the smoothness (red) and f0 (green) data to be labPBR ready: The other datasets that are specified are optional components. More detail about that can be found in the [Implementation Requirements](https://github.com/rre36/lab-pbr/wiki/Implementation-Requirements).**
 
 ## What each channel represents:
 
