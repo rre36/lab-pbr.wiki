@@ -7,7 +7,7 @@
     * Convert perceptual smoothness to linear roughness with `roughness = pow(1 - perceptualSmoothness, 2)`
     * Convert linear roughness to perceptual smoothness with `perceptualSmoothness = 1 - sqrt(roughness)`
 
-  __For texture artists__ : A value of 255 (100%) results in a very smooth material (eg. polished granite). A value of 0 (0%) creates a rough material (eg. rocks).
+  **For texture artists** : A value of 255 (100%) results in a very smooth material (eg. polished granite). A value of 0 (0%) creates a rough material (eg. rocks).
 
 * ### Green
   * Values from 0 to 229 represent F0, also known as reflectance.  
@@ -18,7 +18,7 @@
   * Values from 230 to 255 represent various different metals.  
     Details about this range is provided below.
 
-  __For texture artists__ : This can be described as the minimal reflection strength of the material. So a low f0 value results in a less intense reflection when looking directly at the material while a higher f0 value causes a stronger and more visible reflection. Unlike traditional specularity however this is not a multiplier for the reflection strength, meaning that reflections at flat angles will always be stronger (called "Fresnel", more information about that here: [Principle of the Fresnel effect](https://www.researchgate.net/figure/Principle-of-the-Fresnel-effect-the-amount-of-reflection-on-a-reflective-surface-depends_fig3_319178578) )
+  **For texture artists** : This can be described as the minimal reflection strength of the material. So a low f0 value results in a less intense reflection when looking directly at the material while a higher f0 value causes a stronger and more visible reflection. Unlike traditional specularity however this is not a multiplier for the reflection strength, meaning that reflections at flat angles will always be stronger (called "Fresnel", more information about that here: [Principle of the Fresnel effect](https://www.researchgate.net/figure/Principle-of-the-Fresnel-effect-the-amount-of-reflection-on-a-reflective-surface-depends_fig3_319178578) )
 
 * ### Blue
   * #### On dielectrics:
@@ -28,9 +28,15 @@
   * #### On metals:
     * Reserved for future use.
 
-  __For texture artists__ : For porosity, see it as how much water the material can absord, some exemple values woud be :
-     sand = 64 (it's the material absorbing the most water), wool = 38, wood = 12, metal (and everything impermeable)= 0. 
-     It, for exemple, allow for much more pleasing landscape when it rain in shader supporting it with puddle.
+  **For texture artists** : The porosity value describes how much water a material can absorb. This manifests in the color of the material getting darker and less reflective when wet. This allows for a much more accurate behavior with shaders supporting both porosity and weather based wetness (eg. puddles). Below are some example values.
+
+  | Material | Porosity Value |
+  | --- | --- |
+  | Sand | 64 |
+  | Wool | 38 |
+  | Wood | 12 |
+  | Metals and other impermeable materials | 0 |
+
 
 * ### Alpha
   * it can have values from 0 to 254, 0 being 0% of emissiveness and 254 being 100%.
