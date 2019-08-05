@@ -2,7 +2,7 @@
 
 | Name | Link | Porosity | SSS | Emission | Material AO | POM | Hardcoded Metals |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Chronos Path Tracer | [Discord](https://discord.gg/ppEQz4s) | ❌  | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Chronos Path Tracer | [Discord](https://discord.gg/ppEQz4s) | ❌  | ❌  | ❌  | ❌  | ❌  | ✔️  |
 | Kappa Shader | [Website](https://rre36.github.io/glsl_kappa) | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  |
 | Nostalgia Shader | [Website](https://rre36.github.io/glsl_nostalgia) | ✔️ | ❌  | ✔️ | ✔️ | ❌ | ✔️ |
 | RRe36's Shader | [Website](https://rre36.github.io/glsl_rshader) | ✔️ | ❌  | ✔️ | ✔️ | ❌ | ✔️ |
