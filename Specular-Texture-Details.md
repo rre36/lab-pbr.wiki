@@ -22,7 +22,7 @@
 
 * ### Blue
   * #### On dielectrics:
-    * Values from 0 to 64 represent porosity.
+    * Values from 0 to 64 represent porosity. Examples of the porosity effect can be found [here](https://github.com/rre36/lab-pbr/wiki/Porosity-Examples).
     * Values from 65 to 255 represent subsurface-scattering.
     * Both porosity and subsurface-scattering are stored linearly.
   * #### On metals:
@@ -36,7 +36,7 @@
   | Wool | 38 |
   | Wood | 12 |
   | Metals and other impermeable materials | 0 |
-
+Examples of the porosity effect in action can be found [here](https://github.com/rre36/lab-pbr/wiki/Porosity-Examples).
 
 * ### Alpha
   * it can have values from 0 to 254, 0 being 0% of emissiveness and 254 being 100%.
