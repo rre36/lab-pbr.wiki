@@ -1,5 +1,5 @@
 ## Welcome to the Wiki about the labPBR Format!
-
+[![lab-PBR-logo.jpg](https://i.postimg.cc/150WzgbQ/lab-PBR-logo.jpg)](https://postimg.cc/56057tx7)
 
 ### What is this "labPBR" Format?
 This is a new format for PBR support on both shaders and resource packs, aiming to end the fragmentation of competing formats.  
