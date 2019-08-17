@@ -36,7 +36,8 @@
   | Wool | 38 |
   | Wood | 12 |
   | Metals and other impermeable materials | 0 |
-Examples of the porosity effect in action can be found [here](https://github.com/rre36/lab-pbr/wiki/Porosity-Examples).
+
+   Examples of the porosity effect in action can be found [here](https://github.com/rre36/lab-pbr/wiki/Porosity-Examples).
 
 * ### Alpha
   * it can have values from 0 to 254, 0 being 0% of emissiveness and 254 being 100%.
