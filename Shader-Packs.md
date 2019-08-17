@@ -8,7 +8,7 @@
 | Nostalgia Shader | [Website](https://rre36.github.io/glsl_nostalgia) | ✔️ | ❌  | ✔️ | ✔️ | ❌ | ✔️ |
 | RRe36's Shader | [Website](https://rre36.github.io/glsl_rshader) | ✔️ | ❌  | ✔️ | ✔️ | ❌ | ✔️ |
 | Spectrum | [Github](https://github.com/zombye/spectrum) | ❌  | ✔️  | ✔️  | ✔️  | ✔️  | ❌  |
-| stduhpf's nameless shader | [Discord](https://discord.gg/RpzWN9S) | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ |
+| stduhpf's nameless shader | [Discord](https://discord.gg/RpzWN9S) | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ❌ |
 | Vanilla Plus | [Website](https://rre36.github.io/glProjectsWeb/) | ❌  | ❌  | ✔️ | ✔️ | ❌ | ❌ |
 
 **This list may also take public development versions into account, so make sure to also check the distribution channels for dev-versions.**
