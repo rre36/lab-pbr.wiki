@@ -1,6 +1,6 @@
 ### These shaderpacks have approved support for the labPBR standard.
 
-| Name | Link | Porosity | SSS | Emission | Material AO | POM | Hardcoded Metals |  labPBR Version |
+| Name | Link | Porosity | SSS | Emission | Material AO | POM | Hard-<br>coded Metals |  labPBR Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | BSL | [Website](https://bitslablab.com/) | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | 1.1 |
 | Chronos Path Tracer | [Discord](https://discord.gg/ppEQz4s) | ❌  | ❌  | ❌  | ❌  | ❌  | ✔️  | 1.1 |
