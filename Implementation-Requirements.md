@@ -3,7 +3,7 @@
 * decoding of the RGB channels into the correct material data
 * decoding of the f0/reflectance data into the metallic data, as detailed in the specular texture details
   * hardcoded metals are optional
-* normalizing of the normalmap before processing it to avoid compatibility issues
+* reconstruction of the z-component of the normalmap using the method described in the normal texture details
 
 ### Optional Components:
 * processing of porosity data
