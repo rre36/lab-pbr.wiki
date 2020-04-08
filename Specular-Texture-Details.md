@@ -1,4 +1,4 @@
-**Note that your shaderpack is only required to correctly read the smoothness (red) and f0 (green) data to be labPBR ready. The other datasets that are specified are optional components. More detail about that can be found in the [Implementation Requirements](https://github.com/rre36/lab-pbr/wiki/Implementation-Requirements).**
+**Note that your shaderpack is only required to correctly read the smoothness (red) and f0 (green) data to be labPBR ready. The other specified datasets are optional components. More details about that can be found in the [Implementation Requirements](https://github.com/rre36/lab-pbr/wiki/Implementation-Requirements).**
 
 ## What each channel represents:
 
@@ -68,7 +68,7 @@ Note that certain shaderpacks may not support these predefined metals, and will 
 ## Reasoning for this specific organization:
 For the red and green channels, it is fairly simple:
 * Red represents smoothness in most previous formats, and there isn't a good reason to change that.
-* Green represents metalness in most previous formats. Assigning values for patial metals, while not realistic, could often be used to somewhat control F0.
+* Green represents metalness in most previous formats. Assigning values for partial metals, while not realistic, could often be used to somewhat control F0.
 
 For the rest, we only had two channels left for emission, porosity, and subsurface-scattering, so two of them had to be stored in the same channel.
 We chose to have porosity and subsurface-scattering in the same channel.
