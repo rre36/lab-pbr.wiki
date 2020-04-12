@@ -10,11 +10,8 @@
   **For texture artists** : A value of 255 (100%) results in a very smooth material (eg. polished granite). A value of 0 (0%) creates a rough material (eg. rocks).
 
 * ### Green
-  * Values from 0 to 229 represent F0, also known as reflectance.  
-    This is stored non-linearly to improve the precision where it is needed.  
-    Note that a value of 229 represents exactly 229 divided by 255, or approximately 90%, instead of 100%.
-    * Convert this to linear F0 by squaring it.
-    * Convert linear F0 to this by taking the square-root.
+  * Values from 0 to 229 represent F0, also known as reflectance.
+    This attribute is stored linearly. Please note that a value of 229 represents exactly 229 divided by 255, or approximately 90%, instead of 100%. 
   * Values from 230 to 255 represent various different metals.  
     Details about this range is provided below.
 
