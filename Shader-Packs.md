@@ -12,7 +12,7 @@
 | RRe36's Shader | [Website](https://rre36.github.io/glsl_rshader) | ✔️ | ❌  | ✔️ | ✔️ | ❌ | ✔️ | 1.1 |
 | Simpli-<br>cissimus | [Website](https://rre36.github.io/glProjectsWeb/) | ❌  | ❌  | ✔️ | ✔️ | ❌ | ❌ | 1.3 |
 | Spectrum | [Github](https://github.com/zombye/spectrum) | ❌  | ✔️  | ✔️  | ✔️  | ✔️  | ❌  | 1.2 |
-| stduhpf's universalis shader | [Github](https://github.com/stduhpf/universalis/) | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ | 1.1 |
+| stduhpf's universalis shader | [Github](https://github.com/stduhpf/universalis/) | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ❌ | 1.3 |
 | Vanilla Plus | [Website](https://rre36.github.io/glProjectsWeb/) | ❌  | ❌  | ✔️ | ✔️ | ❌ | ❌ | 1.2 |
 | Ymir | [Website](https://ymir-graphics.github.io/) | ❌  | ❌  | ❌  | ✔️ | ❌ | ✔️ | 1.2 |
 
