@@ -6,8 +6,8 @@
 | Chronos Path Tracer | [Discord](https://discord.gg/ppEQz4s) | ❌  | ❌  | ❌  | ❌  | ❌  | ✔️  | 1.1 |
 | Continuum RT | [Website](https://continuum.graphics/continuum-rt/) | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | 1.3 |
 | Continuum | [Website](https://continuum.graphics/continuum-shaders/) | ❌ | ❌ | ❌ | ✔️ | ✔️ | ✔️ | 1.3 |
-| Kappa Shader | [Website](https://rre36.github.io/glsl_kappa) | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  | 1.2 |
-| Nostalgia Shader | [Website](https://rre36.github.io/glsl_nostalgia) | ✔️ | ❌ | ✔️ | ✔️ | ❌ | ❌ | 1.2 |
+| Kappa Shader | [Website](https://rre36.github.io/glsl_kappa) | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  | 1.3 |
+| Nostalgia Shader | [Website](https://rre36.github.io/glsl_nostalgia) | ✔️ | ❌ | ✔️ | ✔️ | ❌ | ❌ | 1.3 |
 | Raspberry | [Website](https://rutherin.netlify.com/rasp.html) | ❌ | ❌  | ❌ | ❌ | ❌ | ❌ | 1.1 |
 | RRe36's Shader | [Website](https://rre36.github.io/glsl_rshader) | ✔️ | ❌  | ✔️ | ✔️ | ❌ | ✔️ | 1.1 |
 | Simpli-<br>cissimus | [Website](https://rre36.github.io/glProjectsWeb/) | ❌  | ❌  | ✔️ | ✔️ | ❌ | ❌ | 1.3 |
