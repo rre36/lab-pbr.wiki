@@ -2,8 +2,9 @@
 
 | Name | Link | Porosity | SSS | Emission | Material AO | POM | Hard-<br>coded Metals |  labPBR Version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| BSL | [Website](https://bitslablab.com/) | ✔️ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | 1.1 |
+| BSL | [Website](https://bitslablab.com/) | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | 1.3 |
 | Chronos Path Tracer | [Discord](https://discord.gg/ppEQz4s) | ❌  | ❌  | ❌  | ❌  | ❌  | ✔️  | 1.1 |
+| Complementary | [Website](https://www.curseforge.com/minecraft/customization/complementary-shaders) | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | 1.3 |
 | Continuum RT | [Website](https://continuum.graphics/continuum-rt/) | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | 1.3 |
 | Continuum | [Website](https://continuum.graphics/continuum-shaders/) | ❌ | ❌ | ❌ | ✔️ | ✔️ | ✔️ | 1.3 |
 | Kappa Shader | [Website](https://rre36.github.io/glsl_kappa) | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  | 1.3 |
