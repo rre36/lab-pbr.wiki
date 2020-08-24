@@ -8,7 +8,7 @@
 | Continuum RT | [Website](https://continuum.graphics/continuum-rt/) | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | 1.3 |
 | Continuum | [Website](https://continuum.graphics/continuum-shaders/) | ❌ | ❌ | ❌ | ✔️ | ✔️ | ✔️ | 1.3 |
 | Kappa Shader | [Website](https://rre36.github.io/glsl_kappa) | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  | 1.3 |
-| Melon | [Github](https://github.com/TheJSHuA/MelonShaders) | ❌ | ❌ | ✔️  | ❌ | ❌ | ❌ | 1.3 |
+| Melon | [Github](https://github.com/TheJSHuA/MelonShaders) | ✔️ | ❌ | ✔️  | ❌ | ❌ | ✔️ | 1.3 |
 | Nostalgia Shader | [Website](https://rre36.github.io/glsl_nostalgia) | ✔️ | ❌ | ✔️ | ✔️ | ❌ | ❌ | 1.3 |
 | Raspberry | [Website](https://rutherin.netlify.com/rasp.html) | ❌ | ❌  | ✔️ | ❌ | ❌ | ❌ | 1.1 |
 | RRe36's Shader | [Website](https://rre36.github.io/glsl_rshader) | ✔️ | ❌  | ✔️ | ✔️ | ❌ | ✔️ | 1.1 |
