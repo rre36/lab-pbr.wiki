@@ -6,3 +6,4 @@ Note that thanks to the converter **any resource-packs with PBR** can support th
 | Flodri's High-Res Tests | [shaderLABS discord](https://discord.gg/RpzWN9S) | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ❌ |
 | HardTop Vanillaccurate Pack | [Website](https://vanillaccurate.home.blog/author/hardtopnet/) | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
 | Stratum | [Website](https://continuum.graphics/#stratum) | ✔️ | ✔️ | ✔️ | ❌ | ✔️ | ✔️ |
+| Flodri Smooth Vanilla | [CurseForge](https://www.curseforge.com/minecraft/texture-packs/flodri-smooth-vanilla-16x-pbr) | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ |
