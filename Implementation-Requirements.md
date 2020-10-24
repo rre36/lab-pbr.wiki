@@ -26,7 +26,7 @@
 
 ### Optional Components:
 * usage of a normalmap
-* storing the heighmap in the normalmap alpha
+* storing the heightmap in the normalmap alpha
 * usage of the material ao feature
 * providing porosity data
 * usage of the emission/subsurface effect
