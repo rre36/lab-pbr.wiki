@@ -7,6 +7,8 @@
 | Complementary | [Website](https://www.curseforge.com/minecraft/customization/complementary-shaders) | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | 1.3 |
 | Continuum RT | [Website](https://continuum.graphics/continuum-rt/) | ❌ | ❌ | ✔️ | ✔️ | ✔️ | ✔️ | 1.3 |
 | Continuum | [Website](https://continuum.graphics/continuum-shaders/) | ❌ | ❌ | ❌ | ✔️ | ✔️ | ✔️ | 1.3 |
+| Fayer3's Enhanced Default Edit | [Discord](https://discord.gg/RpzWN9S) | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  | 1.3 |
+| Fraction | [Discord](https://discord.gg/Pj7aXg3) | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  | 1.3 |
 | Kappa Shader | [Website](https://rre36.github.io/glsl_kappa) | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  | ✔️  | 1.3 |
 | Melon | [Github](https://github.com/TheJSHuA/MelonShaders) | ✔️ | ❌ | ✔️  | ❌ | ❌ | ✔️ | 1.3 |
 | Nostalgia Shader | [Website](https://rre36.github.io/glsl_nostalgia) | ✔️ | ❌ | ✔️ | ✔️ | ❌ | ❌ | 1.3 |
