@@ -8,5 +8,5 @@ Note that thanks to the converter **any resource-packs with PBR** can support th
 | HardTop Realaccurate Pack | [Website](https://hardtopnet.ovh/download/) | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
 | HardTop Toonaccurate Pack | [Website](https://hardtopnet.ovh/download/) | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
 | Matteo Rizzo: Pastello | [Website](http://matteorizzo.com/pastello) | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
-| Stratum | [Website](https://continuum.graphics/#stratum) | ✔️ | ✔️ | ✔️ | ❌ | ✔️ | ✔️ |
+| Stratum | [Website](https://continuum.graphics/stratum-resourcepack/) | ✔️ | ✔️ | ✔️ | ❌ | ✔️ | ✔️ |
 | Flodri Smooth Vanilla | [CurseForge](https://www.curseforge.com/minecraft/texture-packs/flodri-smooth-vanilla-16x-pbr) | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ |
