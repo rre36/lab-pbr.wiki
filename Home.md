@@ -1,3 +1,5 @@
+## this wiki is no longer being updated, please refer to the new ShaderLABS wiki: https://wiki.shaderlabs.org/wiki/LabPBR_Material_Standard
+
 ## Welcome to the Wiki about the labPBR Format!
 [![lab-PBR-logo.jpg](https://i.postimg.cc/150WzgbQ/lab-PBR-logo.jpg)](https://postimg.cc/56057tx7)
 
